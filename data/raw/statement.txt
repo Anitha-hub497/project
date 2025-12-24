@@ -1,0 +1,43 @@
+MST KULSU
+Opening Date : 15/06/2020 Currency Code: TK
+Md
+MST.Arfan
+Miraz BUTI BANU Ahmed
+PURBO
+Holding NARIONPUR
+No 257 Demra Interest Rate: 4.00 %
+Holding 23 Jigatala
+SUNAMGA FULBARI, DINAJPUR-5260
+Dhaka 1362 Dhaka 1209
+Dhanmondi
+
+Date: 01/02/2021
+01/07/2020 To 31/08/2021
+
+Account No. 0084-03100052541
+
+
+DATE        PARTICULARS                         WITHDRAWAL    DEPOSIT     BALANCE
+
+01/08/2020  CASH RECIVED                                     20,000.00   20,000.00
+30/08/2021  TRANSFER CHEQUE BOOK               1,000.00        00.00      19,000.00
+10/07/2021  CASH WITHDRAW FROM ATM             2,000.00        00.00      17,000.00
+14/07/2020  CASH RECIVED                         00.00      5,000.00     22,000.00
+17/07/2020  TRANSFER CHEQUE BOOK               4,000.00        00.00      18,000.00
+20/07/2020  CASH WITHDRAW                     5,000.00        00.00      13,000.00
+05/08/2020  CASH DEPOSIT BY CASH                00.00     10,000.00     23,000.00
+09/08/2020  TRANSFER CHEQUE BOOK               3,000.00        00.00      20,000.00
+12/08/2020  CASH PAYMENT                      4,000.00        00.00      16,000.00
+13/08/2020  CASH RECIVED                        00.00     20,000.00     36,000.00
+14/08/2020  CASH PAY                          3,000.00        00.00      33,000.00
+19/08/2020  CASH RECEIVED                     1,000.00        00.00      32,000.00
+20/08/2020  TRANSFER CHEQUE BOOK               1,000.00        00.00      31,000.00
+21/08/2020  CASH WITHDRAW FROM ATM             2,000.00        00.00      29,000.00
+22/08/2020  CHARGE SMS Banking Renewal         3,000.00        00.00      26,000.00
+23/08/2020  Charge incl. VAT July-Dec 2019     2,000.00        00.00      24,000.00
+25/08/2020  CASH PAY TO MD RAMJAN              2,000.00        00.00      22,000.00
+27/08/2020  CHARGE Maintenance Charge          3,000.00        00.00      19,000.00
+30/08/2020  Including Vat                     5,000.00        00.00      14,000.00
+31/08/2020  EXCISE DUTY Excise Duty            3,000.00        00.00      11,000.00
+
+Total : 42,000.00    55,000.00
